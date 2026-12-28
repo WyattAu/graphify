@@ -1,0 +1,13 @@
+# graphify
+
+> This project has a graphify knowledge graph at graphify-out/.
+
+- [AGENTS.md](AGENTS.md)
+- [ARCHITECTURE.md](ARCHITECTURE.md)
+- [RELEASING.md](RELEASING.md)
+- [docs](docs/)
+- [always_on](graphify/always_on/)
+- [analyze.py](graphify/analyze.py)
+- [build.py](graphify/build.py)
+- [cli.py](graphify/cli.py)
+- [tests](tests/)
